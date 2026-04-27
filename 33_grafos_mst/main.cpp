@@ -8,6 +8,7 @@
 #include <vector>
 #include <queue>
 #include <climits>
+#include <algorithm>
 
 #define PRIM_V 4  ///< Número de vértices para el algoritmo de Prim
 
